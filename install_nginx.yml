@@ -1,0 +1,15 @@
+# install_nginx.yml
+---
+- name: Instalar e configurar o Nginx
+  hosts: webservers
+  become: yes  # Indica que as tarefas devem ser executadas com privilégios de superusuário (sudo)
+
+  tasks:
+    - name: Atualizar o cache do apt
+      apt:
+        update_cache: yes
+
+    - name: Instalar o Nginx
+      apt:
+        name: nginx
+        state: present
