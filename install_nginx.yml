@@ -13,3 +13,13 @@
       apt:
         name: nginx
         state: present
+    - name: Copiar a pagina index.html personalizada
+      copy:
+        src: files/index.html #arquivo de origem no control node
+        dest: /var/www/html/index.html # caminho de destino no managed node
+      notify: Reiniciar Nginx  # notifica o handler se este arquivo fo alterado
+  handlers:
+    - name: Reiniciar Nginx
+      service:
+        name: nginx
+        state: restarted

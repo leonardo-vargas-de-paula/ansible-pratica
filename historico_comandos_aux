@@ -1,0 +1,77 @@
+973  mkdir ansible-lab && cd ansible-lab
+  974  ls
+  975  nano hosts
+  976  ls -lha
+  977  ansible all -i hosts -m ping
+  978  cat hosts
+  979  ssh leonardo@192.168.56.105
+  980  ansible all -i hosts -m ping -u vagrant --ask-pass
+  981  nano hosts
+  982  ansible all -i hosts -m ping
+  983  ansible all -i hosts -m ping -u leonardo --ask-pass
+  984  sudo apt update
+  985  sudo apt install sshpass -y
+  986  ansible all -i hosts -m ping -u leonardo --ask-pass
+  987  echo history
+  988  history
+  989  history > historico_comandos
+  990  ls 
+  991  cat historico_comandos
+  992  nano historico_comandos
+  993  echo " 975  nano hosts
+  976  ls -lha
+  977  ansible all -i hosts -m ping
+  978  cat hosts
+  979  ssh leonardo@192.168.56.105
+  980  ansible all -i hosts -m ping -u vagrant --ask-pass
+  981  nano hosts
+  982  ansible all -i hosts -m ping
+  983  ansible all -i hosts -m ping -u leonardo --ask-pass
+  984  sudo apt update
+  985  sudo apt install sshpass -y
+  986  ansible all -i hosts -m ping -u leonardo --ask-pass
+  987  echo history
+  988  history
+  989  history > historico_comando" > historico_comandos
+  994  cat historico_comandos
+  995  ls
+  996  nano nano install_nginx.yml
+  997  ls
+  998  cat install_nginx.yml
+  999  nano install_nginx.yml
+ 1000  ansible-playbook -i hosts install_nginx.yml
+ 1001  nano hosts
+ 1002  ansible-playbook -i hosts install_nginx.yml --ask-pass
+ 1003  ssh leonardo@192.168.56.105
+ 1004  ansible-playbook -i hosts install_nginx.yml --ask-pass
+ 1005  ansible-playbook -i hosts install_nginx.yml -u leonardo --ask-pass --ask-become-pass
+ 1006  hisotry
+ 1007  history
+ 1008  ssh root@192.168.56.105
+ 1009  ssh leonardo@192.168.56.105
+ 1010  ansible-playbook -i hosts install_nginx.yml -u leonardo --ask-pass --ask-become-pass
+ 1011  ls
+ 1012  history | awk '$1 >= 973' > historico_comandos
+ 1177  mkdir files
+ 1178  nano index.html
+ 1179  ls
+ 1180  cat index.html
+ 1181  nano install_nginx.yml
+ 1182  cat install_nginx.yml
+ 1183  ls
+ 1184  mv index.html files
+ 1185  ls
+ 1186  ls files
+ 1187  cat historico
+ 1188  cat historico_comandos
+ 1189  ansible all -i hosts -m ping -u leonardo --ask-pass
+ 1190  ansible-playbook -i hosts install_nginx.yml -u leonardo --ask-pass --ask-become-pass
+ 1191  cat install_nginx
+ 1192  ls
+ 1193  nano install_nginx.yml
+ 1194  ansible-playbook -i hosts install_nginx.yml -u leonardo --ask-pass --ask-become-pass
+ 1195  history | awk '$1 >= 973' > historico_comandos
+ 1196  cat historico_comandos
+ 1197  history
+ 1198  nano historico_comandos_aux
+ 1199  history | awk '$1 >= 1177' > historico_comandos
